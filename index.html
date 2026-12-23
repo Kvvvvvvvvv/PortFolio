@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keerthivasan E — AI Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Keerthivasan E, AI Software Developer and B.Tech CSE student at VIT Chennai building AI-powered systems with security at the core."
+    />
+    <meta name="author" content="Keerthivasan E" />
+    <meta name="theme-color" content="#070b14" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Keerthivasan E — AI Software Developer" />
+    <meta
+      property="og:description"
+      content="AI Software Developer building multimodal AI, computer vision, and security-first full-stack systems. Open to internships (Jan–Jun 2027) and full-time roles from Jan 2027."
+    />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Keerthivasan E — AI Software Developer" />
+    <meta
+      name="twitter:description"
+      content="AI Software Developer building AI-powered software with security as a strength. VIT Chennai CSE '27."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('ke-theme');
+          var theme = stored || 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
